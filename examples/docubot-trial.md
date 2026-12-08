@@ -1,6 +1,14 @@
 # Should DocuBot build employee search next?
 
-This is a real Codex Court run using a fictional scenario. The six jurors voted to revise the plan.
+DocuBot is a chatbot that answers employees’ questions using company documents and shows where each answer came from. In this fictional scenario, one developer has 10 workdays. Should she spend them improving those answers or build a feature that helps employees find the right colleague to ask?
+
+## What the trial changed
+
+The original plan was to build employee search first and run a two-week pilot. The trial surfaced a problem with that plan. If few people used the pilot, the developer wouldn’t know whether employees rarely needed help finding a colleague or whether the search had too few useful profiles.
+
+All six jurors voted **REVISE**. The judge suggested asking engineers for recent examples of when they struggled to find the right colleague and checking whether volunteers’ profiles cover those topics. If both checks pass, run the pilot. Otherwise, spend the 10 days improving document search and citations.
+
+Codex Court ran the trial below using the fictional scenario.
 
 ## Fictional user prompt
 
