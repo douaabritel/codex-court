@@ -1,0 +1,13 @@
+interface:
+  display_name: Court
+  short_description: Stress-test an idea with a jury
+  default_prompt: Use $court to put my idea on trial.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
